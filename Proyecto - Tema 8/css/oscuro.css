@@ -1,0 +1,27 @@
+/* =====================================================
+   NEXO - Tema oscuro
+   Mismos nombres de variable que claro.css; solo cambian los valores.
+   ===================================================== */
+:root {
+    color-scheme: dark;
+
+    /* Paleta de marca */
+    --color-principal: #111110;
+    --color-secundario: #d4f55a;
+    --color-secundario-oscuro: #a8c92a;
+
+    /* Fondos */
+    --color-fondo: #1c1c1a;
+    --color-superficie: #2b2b28;
+    --color-tarjeta: #2f2f2b;
+
+    /* Texto y bordes */
+    --color-texto: #f1f1ec;
+    --color-texto-suave: #c4c4bb;
+    --color-texto-inverso: #ffffff;
+    --color-texto-boton: #1f1f1a;
+    --color-borde: #5c5c55;
+}
+
+/* El logotipo es negro y transparente: se invierte para verse sobre fondo oscuro */
+.logo { filter: invert(1); }
