@@ -1,0 +1,358 @@
+/* ==========================================================================
+   NEXO — Hoja de estilos base (estructura, componentes e interactividad)
+   UD8: Sin Flexbox ni Grid. Los colores se gestionan en claro.css y oscuro.css
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. VARIABLES BASE Y RESETEO
+   -------------------------------------------------------------------------- */
+:root {
+    --fuente-principal: "Segoe UI", Arial, sans-serif;
+    --espacio-xs: 6px;
+    --espacio-sm: 12px;
+    --espacio-md: 20px;
+    --espacio-lg: 32px;
+    --radio-borde: 6px;
+
+    font-family: var(--fuente-principal);
+    line-height: 1.6;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    margin: 0;
+    background-color: var(--fondo);
+    color: var(--texto);
+}
+
+/* --------------------------------------------------------------------------
+   2. ESTRUCTURA GENERAL Y TIPOGRAFÍA
+   -------------------------------------------------------------------------- */
+.encabezado {
+    padding: var(--espacio-md);
+    border-bottom: 1px solid var(--borde);
+    background-color: var(--superficie);
+    color: var(--texto);
+}
+
+.encabezado__contenido {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 0 auto var(--espacio-sm);
+}
+
+.contenido {
+    min-height: 60vh;
+    padding: var(--espacio-lg) var(--espacio-md);
+    background-color: var(--fondo);
+    color: var(--texto);
+}
+
+.seccion {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.titulo {
+    margin-top: 0;
+    margin-bottom: var(--espacio-md);
+    line-height: 1.25;
+}
+
+.texto-destacado {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.pie {
+    padding: var(--espacio-sm) var(--espacio-md);
+    border-top: 1px solid var(--borde);
+    background-color: var(--superficie);
+    color: var(--texto);
+    text-align: center;
+}
+
+.pie p {
+    margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   3. MENÚ DE NAVEGACIÓN (Apartado 5: inline-block, estados y pseudoelementos)
+   -------------------------------------------------------------------------- */
+.nav {
+    margin-top: var(--espacio-xs);
+}
+
+.nav__lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+.nav__lista li {
+    display: inline-block;
+    margin: 4px 6px;
+}
+
+.nav__enlace {
+    position: relative;
+    display: inline-block;
+    padding: 8px 14px;
+    border: 1px solid transparent;
+    border-radius: var(--radio-borde);
+    color: var(--texto);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Estados de los enlaces */
+.nav__enlace:visited {
+    color: var(--texto);
+}
+
+.nav__enlace:hover {
+    border-color: var(--borde);
+    background-color: var(--fondo);
+}
+
+.nav__enlace:active {
+    background-color: var(--acento);
+    color: var(--texto-boton);
+}
+
+.nav__enlace:focus-visible {
+    outline: 2px solid var(--acento);
+    outline-offset: 2px;
+}
+
+/* Enlace activo y pseudoelemento decorativo */
+.nav__enlace--activo {
+    font-weight: 700;
+}
+
+.nav__enlace--activo::after {
+    content: "";
+    position: absolute;
+    right: 14px;
+    bottom: 3px;
+    left: 14px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: var(--acento);
+}
+
+/* --------------------------------------------------------------------------
+   4. TARJETAS, MULTIMEDIA Y TABLA DE TARIFAS
+   -------------------------------------------------------------------------- */
+.tarjeta {
+    position: relative;
+    margin: var(--espacio-md) 0;
+    padding: var(--espacio-md);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio-borde);
+    background-color: var(--tarjeta-fondo);
+}
+
+.tarjeta__titulo {
+    margin-top: 0;
+    margin-bottom: var(--espacio-xs);
+}
+
+.tarjeta__texto {
+    margin-bottom: 0;
+}
+
+.tarjeta--destacada {
+    border-width: 2px;
+    border-color: var(--acento);
+}
+
+.tarjeta--destacada::before {
+    content: "★ RECOMENDADO";
+    display: inline-block;
+    margin-bottom: var(--espacio-xs);
+    padding: 2px 8px;
+    border-radius: 4px;
+    background-color: var(--acento);
+    color: var(--texto-boton);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.imagen-principal {
+    display: block;
+    width: 100%;
+    max-height: 520px;
+    margin-bottom: var(--espacio-md);
+    border-radius: var(--radio-borde);
+    object-fit: cover;
+}
+
+.video {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    margin: var(--espacio-lg) auto;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio-borde);
+}
+
+.tabla-tarifas {
+    width: 100%;
+    margin: var(--espacio-md) 0 var(--espacio-lg);
+    border-collapse: collapse;
+    background-color: var(--tarjeta-fondo);
+}
+
+.tabla-tarifas th,
+.tabla-tarifas td {
+    padding: var(--espacio-sm);
+    border: 1px solid var(--borde);
+    text-align: left;
+}
+
+.tabla-tarifas thead th {
+    background-color: var(--superficie);
+    font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   5. FORMULARIO Y CONTROLES INTERACTIVOS (Apartado 5)
+   -------------------------------------------------------------------------- */
+.formulario {
+    max-width: 650px;
+    margin-top: var(--espacio-md);
+    padding: var(--espacio-md);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio-borde);
+    background-color: var(--tarjeta-fondo);
+}
+
+.formulario__grupo {
+    margin: 0 0 16px;
+}
+
+.formulario__etiqueta {
+    display: block;
+    margin-bottom: var(--espacio-xs);
+    font-weight: 700;
+}
+
+.formulario__etiqueta--obligatoria::after {
+    content: " *";
+    color: var(--acento);
+    font-weight: 700;
+}
+
+.formulario__campo {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    background-color: var(--campo-fondo);
+    color: var(--texto);
+    font: inherit;
+}
+
+/* Estados de campos de formulario */
+.formulario__campo:focus {
+    border-color: var(--acento);
+    outline: 2px solid var(--acento);
+    outline-offset: 1px;
+}
+
+.formulario__campo:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.formulario__check {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    vertical-align: middle;
+    accent-color: var(--acento);
+}
+
+.formulario__check:checked + .formulario__check-texto {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid var(--acento);
+    border-radius: 4px;
+    background-color: var(--acento);
+    color: var(--texto-boton);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.boton:hover {
+    opacity: 0.9;
+}
+
+.boton:active {
+    position: relative;
+    top: 1px;
+}
+
+.boton:focus-visible {
+    outline: 2px solid var(--acento);
+    outline-offset: 2px;
+}
+
+.boton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* --------------------------------------------------------------------------
+   6. ADAPTACIÓN A PANTALLAS PEQUEÑAS
+   -------------------------------------------------------------------------- */
+@media (max-width: 600px) {
+    .encabezado,
+    .contenido {
+        padding: 16px 12px;
+    }
+
+    .nav__lista li {
+        display: block;
+        margin: 4px 0;
+    }
+
+    .nav__enlace {
+        display: block;
+    }
+
+    .tabla-tarifas {
+        font-size: 0.9rem;
+    }
+
+    .tabla-tarifas th,
+    .tabla-tarifas td {
+        padding: 8px;
+    }
+}

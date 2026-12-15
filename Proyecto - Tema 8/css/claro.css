@@ -1,0 +1,14 @@
+/* ==========================================================================
+   NEXO — Tema Claro (variables de color)
+   ========================================================================== */
+:root {
+    color-scheme: light;
+    --fondo: #f4f5f7;
+    --superficie: #e1e4e8;
+    --tarjeta-fondo: #ffffff;
+    --campo-fondo: #ffffff;
+    --texto: #1a1d20;
+    --texto-boton: #ffffff;
+    --borde: #8c959f;
+    --acento: #1f4e78;
+}
