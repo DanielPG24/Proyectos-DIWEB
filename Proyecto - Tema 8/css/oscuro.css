@@ -1,14 +1,12 @@
-/* ==========================================================================
-   NEXO — Tema Claro (variables de color)
-   ========================================================================== */
+/* NEXO — Tema Oscuro (variables de color) */
 :root {
-    color-scheme: light;
-    --fondo: #f4f5f7;
-    --superficie: #e1e4e8;
-    --tarjeta-fondo: #ffffff;
-    --campo-fondo: #ffffff;
-    --texto: #1a1d20;
-    --texto-boton: #ffffff;
-    --borde: #8c959f;
-    --acento: #1f4e78;
+    color-scheme: dark;
+    --fondo: #1a1d20;
+    --superficie: #2c3035;
+    --tarjeta-fondo: #3c4045;
+    --campo-fondo: #2c3035;
+    --texto: #e1e4e8;
+    --texto-boton: #1a1d20;
+    --borde: #5a6066;
+    --acento: #4a90e2;
 }

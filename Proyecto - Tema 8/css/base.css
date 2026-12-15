@@ -1,11 +1,4 @@
-/* ==========================================================================
-   NEXO — Hoja de estilos base (estructura, componentes e interactividad)
-   UD8: Sin Flexbox ni Grid. Los colores se gestionan en claro.css y oscuro.css
-   ========================================================================== */
-
-/* --------------------------------------------------------------------------
-   1. VARIABLES BASE Y RESETEO
-   -------------------------------------------------------------------------- */
+/* Variables y configuración base */
 :root {
     --fuente-principal: "Segoe UI", Arial, sans-serif;
     --espacio-xs: 6px;
@@ -31,9 +24,7 @@ body {
     color: var(--texto);
 }
 
-/* --------------------------------------------------------------------------
-   2. ESTRUCTURA GENERAL Y TIPOGRAFÍA
-   -------------------------------------------------------------------------- */
+/* Cabecera, contenido y pie */
 .encabezado {
     padding: var(--espacio-md);
     border-bottom: 1px solid var(--borde);
@@ -90,9 +81,7 @@ body {
     margin: 0;
 }
 
-/* --------------------------------------------------------------------------
-   3. MENÚ DE NAVEGACIÓN (Apartado 5: inline-block, estados y pseudoelementos)
-   -------------------------------------------------------------------------- */
+/* Menú de navegación */
 .nav {
     margin-top: var(--espacio-xs);
 }
@@ -120,7 +109,7 @@ body {
     text-decoration: none;
 }
 
-/* Estados de los enlaces */
+/* Estados del menú */
 .nav__enlace:visited {
     color: var(--texto);
 }
@@ -140,7 +129,7 @@ body {
     outline-offset: 2px;
 }
 
-/* Enlace activo y pseudoelemento decorativo */
+/* Enlace activo y línea inferior */
 .nav__enlace--activo {
     font-weight: 700;
 }
@@ -156,9 +145,7 @@ body {
     background-color: var(--acento);
 }
 
-/* --------------------------------------------------------------------------
-   4. TARJETAS, MULTIMEDIA Y TABLA DE TARIFAS
-   -------------------------------------------------------------------------- */
+/* Tarjetas, multimedia y tabla */
 .tarjeta {
     position: relative;
     margin: var(--espacio-md) 0;
@@ -182,6 +169,7 @@ body {
     border-color: var(--acento);
 }
 
+/* Etiqueta superior en tarjeta destacada */
 .tarjeta--destacada::before {
     content: "★ RECOMENDADO";
     display: inline-block;
@@ -233,9 +221,7 @@ body {
     font-weight: 700;
 }
 
-/* --------------------------------------------------------------------------
-   5. FORMULARIO Y CONTROLES INTERACTIVOS (Apartado 5)
-   -------------------------------------------------------------------------- */
+/* Formulario y botón */
 .formulario {
     max-width: 650px;
     margin-top: var(--espacio-md);
@@ -255,6 +241,7 @@ body {
     font-weight: 700;
 }
 
+/* Marca de campo obligatorio */
 .formulario__etiqueta--obligatoria::after {
     content: " *";
     color: var(--acento);
@@ -272,7 +259,7 @@ body {
     font: inherit;
 }
 
-/* Estados de campos de formulario */
+/* Estados de campos del formulario */
 .formulario__campo:focus {
     border-color: var(--acento);
     outline: 2px solid var(--acento);
@@ -329,9 +316,7 @@ body {
     cursor: not-allowed;
 }
 
-/* --------------------------------------------------------------------------
-   6. ADAPTACIÓN A PANTALLAS PEQUEÑAS
-   -------------------------------------------------------------------------- */
+/* Estilos para móvil */
 @media (max-width: 600px) {
     .encabezado,
     .contenido {
