@@ -1,0 +1,27 @@
+/* =====================================================
+   NEXO - Tema claro
+   Solo define valores de color (propiedades personalizadas).
+   Los nombres son los mismos que en oscuro.css.
+   ===================================================== */
+:root {
+    color-scheme: light;
+
+    /* Paleta de marca */
+    --color-principal: #1f1f1a;        /* carbon del logotipo */
+    --color-secundario: #d4f55a;       /* lima de acento (botones, detalles) */
+    --color-secundario-oscuro: #a8c92a;
+
+    --color-acento: #55690a;            /* foco, asterisco y enlace activo */
+
+    /* Fondos */
+    --color-fondo: #f4f4f0;
+    --color-superficie: #e3e3dc;       /* cabecera */
+    --color-tarjeta: #ffffff;
+
+    /* Texto y bordes */
+    --color-texto: #1a1a17;
+    --color-texto-suave: #4a4a44;
+    --color-texto-inverso: #ffffff;
+    --color-texto-boton: #1f1f1a;
+    --color-borde: #8a8a82;
+}

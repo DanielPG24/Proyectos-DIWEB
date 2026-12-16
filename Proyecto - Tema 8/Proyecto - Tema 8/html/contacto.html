@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto - NEXO</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/claro.css" title="Tema Claro">
     <link rel="alternate stylesheet" href="../css/oscuro.css" title="Tema Oscuro">
@@ -37,24 +40,35 @@
             <h2>Envíanos un mensaje</h2>
             <form class="formulario" action="#" method="post">
                 <p class="formulario__grupo">
-                    <label class="formulario__etiqueta" for="nombre">Nombre:</label><br>
-                    <input class="formulario__campo" type="text" id="nombre" name="nombre" required>
+                    <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="nombre">Nombre:</label>
+                    <input class="formulario__campo" type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
                 </p>
                 <p class="formulario__grupo">
-                    <label class="formulario__etiqueta" for="email">Correo electrónico:</label><br>
-                    <input class="formulario__campo" type="email" id="email" name="email" required>
+                    <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="email">Correo electrónico:</label>
+                    <input class="formulario__campo" type="email" id="email" name="email" placeholder="nombre@ejemplo.com" required>
                 </p>
                 <p class="formulario__grupo">
-                    <label class="formulario__etiqueta" for="mensaje">Consulta:</label><br>
-                    <textarea class="formulario__campo" id="mensaje" name="mensaje" rows="4" required></textarea>
+                    <label class="formulario__etiqueta" for="centro">Centro asignado:</label>
+                    <input class="formulario__campo" type="text" id="centro" name="centro" value="NEXO Club Central" disabled>
                 </p>
-                <button class="boton" type="submit">Enviar</button>
+                <p class="formulario__grupo">
+                    <label class="formulario__etiqueta formulario__etiqueta--obligatoria" for="mensaje">Consulta:</label>
+                    <textarea class="formulario__campo" id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu duda o solicitud..." required></textarea>
+                </p>
+                <p class="formulario__grupo">
+                    <input class="formulario__check" type="checkbox" id="privacidad" name="privacidad" required>
+                    <label class="formulario__check-texto" for="privacidad">Acepto la política de privacidad</label>
+                </p>
+                <button class="boton" type="submit">Enviar consulta</button>
             </form>
         </section>
     </main>
 
     <footer class="pie">
         <p>&copy; NEXO</p>
+        <p><a href="https://jigsaw.w3.org/css-validator/check/referer">
+            <img class="pie__validador" src="https://jigsaw.w3.org/css-validator/images/vcss-blue" alt="¡CSS Válido!">
+        </a></p>
     </footer>
 </body>
 
